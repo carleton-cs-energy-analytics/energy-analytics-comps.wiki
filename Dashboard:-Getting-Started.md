@@ -1,5 +1,3 @@
-# marthas-dashboard
-
 Project currently modeled off these resources:
 
 1. [Flask project structure documentation](http://flask.pocoo.org/docs/0.12/patterns/packages/)
