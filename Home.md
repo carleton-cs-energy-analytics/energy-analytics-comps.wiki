@@ -28,6 +28,7 @@ Documentation for both repos is located here, in the `energy-analytics-comps` [G
   * [Getting Started](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Dashboard:-Getting-Started)
 
 - Other
+  * [Travis CI](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Travis-Continuous-Integegration-(CI))
   * [Useful Git Stuff](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Useful-Git-Stuff)
   * [Working With Remote Server](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Working-with-Remote-Server)
 
