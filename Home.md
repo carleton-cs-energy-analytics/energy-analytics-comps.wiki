@@ -26,3 +26,13 @@ carleton-cs-energy-analytics
 - The `energy-analytics-comps` repo acquires energy data, imports it into the database, and serves it via an API at: http://energycomps.its.carleton.edu/api/index.php.
 
 - The `marthas-dashboard` repo queries the API, and serves useful visualizations at: http://energycomps.its.carleton.edu/dashboard/
+
+We are currently trying to use GitHub as a central location to manage tasks and maintain documentation.
+
+### Tasks
+
+- Tasks related to each repo are created/managed using that repo's Github issue tracker.
+  * [energy-analytics-comps issues](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps)
+  * [marthas-dashboard issues](https://github.com/carleton-cs-energy-analytics/marthas-dashboard/issues)
+
+- Tasks from both repos are organized into projects, on the [organization's project page](https://github.com/orgs/carleton-cs-energy-analytics/projects)
