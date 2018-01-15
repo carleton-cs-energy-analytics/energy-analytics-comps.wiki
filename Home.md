@@ -1,17 +1,5 @@
 Welcome to the energy-analytics-comps wiki!
 
-## Pages
-
-(If you add a page to it, add a link here!)
-
-- [Data Importers](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Data-Importers)
-
-- [Database Structure](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Database-Structure)
-
-- [Useful Git Stuff](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Useful-Git-Stuff)
-
-- [Working With Remote Server](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Working-with-Remote-Server)
-
 ## Project Structure
 
 Our COMPS project, `carleton-cs-energy-analytics`, is currently split into two separate repositories:
@@ -27,9 +15,21 @@ carleton-cs-energy-analytics
 
 - The `marthas-dashboard` repo queries the API, and serves useful visualizations at: http://energycomps.its.carleton.edu/dashboard/
 
+
 ## Documentation
 
 Documentation for both repos is located here, in the `energy-analytics-comps` [Github Wiki tab](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki).
+
+(If you add a page to it, add a link here!)
+
+- energy-analytics-comps
+  * [Data Importers](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Data-Importers)
+  * [Database Structure](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Database-Structure)
+
+- Other
+  * [Useful Git Stuff](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Useful-Git-Stuff)
+  * [Working With Remote Server](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Working-with-Remote-Server)
+
 
 ## Task Management
 
