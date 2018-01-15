@@ -25,7 +25,7 @@ Documentation for both repos is located here, in the `energy-analytics-comps` [G
   * [Database Structure](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Database-Structure)
 
 - marthas-dashboard
-  * Page
+  * [Getting Started](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Dashboard:-Getting-Started)
 
 - Other
   * [Useful Git Stuff](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Useful-Git-Stuff)
