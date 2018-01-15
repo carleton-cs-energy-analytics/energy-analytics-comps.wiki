@@ -2,7 +2,7 @@ Welcome to the energy-analytics-comps wiki!
 
 ## Project Structure
 
-Our COMPS project, `carleton-cs-energy-analytics`, is currently split into two separate repositories:
+Our COMPS project is currently split into two separate repositories:
 
 ```
 carleton-cs-energy-analytics
