@@ -23,6 +23,8 @@ Documentation for both repos is located here, in the `energy-analytics-comps` [G
 - energy-analytics-comps
   * [Data Importers](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Data-Importers)
   * [Database Structure](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Database-Structure)
+  * [API](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/API)
+
 
 - marthas-dashboard
   * [Getting Started](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Dashboard:-Getting-Started)
@@ -41,4 +43,3 @@ Documentation for both repos is located here, in the `energy-analytics-comps` [G
   * [marthas-dashboard issues](https://github.com/carleton-cs-energy-analytics/marthas-dashboard/issues)
 
 - Tasks from both repos are organized into projects, on the [organization's project page](https://github.com/orgs/carleton-cs-energy-analytics/projects)
-
