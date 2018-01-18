@@ -31,7 +31,7 @@ Documentation for both repos is located here, in the `energy-analytics-comps` [G
   * [Analysis Algorithms](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Analysis-Algorithms)
 
 - Other
-  * [Travis CI](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Travis-Continuous-Integegration-(CI))
+  * [Travis CI](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Travis-Continuous-Integration-(CI))
   * [Working With Remote Server](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Working-with-Remote-Server)
   * [Useful Git Stuff](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Useful-Git-Stuff)
 
