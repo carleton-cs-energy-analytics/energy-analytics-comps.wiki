@@ -29,6 +29,7 @@ Documentation for both repos is located here, in the `energy-analytics-comps` [G
 - marthas-dashboard
   * [Getting Started](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Dashboard:-Getting-Started)
   * [Analysis Algorithms](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Analysis-Algorithms)
+  * [Data Analysis: what we have done so far](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Data-Analysis:-what-we-have-done-so-far)
 
 - Other
   * [Travis CI](https://github.com/carleton-cs-energy-analytics/energy-analytics-comps/wiki/Travis-Continuous-Integration-(CI))
