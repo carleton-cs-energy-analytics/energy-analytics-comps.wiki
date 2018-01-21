@@ -39,4 +39,8 @@ See [sklearn documentation page](http://scikit-learn.org/stable/modules/generate
 * impossibly slow with continuous data - must bin everything
 * can include categorical data (enumerated data in our DB)
 * must specify by name which columns are used as features (might be some way around this, I didn't pursue)
-
+### Example code:
+```{r}
+# classify the "EV.RMG07.V" col of the "binned_data" dataframe based on the values of the "EV.RMG06.V" col
+test_tree = rpart(binned_data$EV.RMG07.V ~ binned_data$EV.RMG06.V, method = "class", data=binned_data)
+```
