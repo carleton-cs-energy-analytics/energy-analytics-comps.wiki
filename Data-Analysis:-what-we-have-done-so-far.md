@@ -1,4 +1,34 @@
-# Association Rules
+# Association Rules-- Orange (current implementation)
+[About Orange](https://github.com/biolab/orange3-associate/blob/master/orangecontrib/associate/fpgrowth.py)
+
+In ```Association_Rules_Orange.py``` we have our association rules algorithm, which uses the API to obtain a dataframe of points and pointvalues, converts that into an Orange Table, uses binning and one-hot-encoding in order to prep the data for the algorithms.  We then use Orange to get a frequent itemset which is a list of pointvalues (post binning and encoding) that are often found together.  This frequent itemset is then used to generate our association rules, which are lists of commonly seen occurrences, like if point1 in bin 1 and point2 in bin2 then point3 in bin3.  
+
+## To use this code:
+* ```pip install Orange3```
+* ```pip install orange3-associate```
+* ```python3 -m marthas_dashboard.analysis.Association_Rules_Orange.py```
+   * From [marthas-dashboard](https://github.com/carleton-cs-energy-analytics/marthas-dashboard.git)
+* To change the points, change the building id or the times given
+
+## To expand this code for other types of our data:
+* SHOULD be able to follow along general guideline outlined below (using functions in the specified file)
+* Just change the ```getDFBuildingValuesInRange``` to another api calling method of your choice (and be sure to clean/pivot the data)
+
+```python
+df = getDFBuildingValuesInRange('4', '2017-08-18 12:00', '2017-08-18 20:00')
+orange_table = df2table(df)
+data_table, X, mapping = formatTable(orange_table)
+class_items = getClassItems(data_table, mapping)
+
+itemsets = dict(frequent_itemsets(X, .4))
+rules = getAssociationRules(itemsets, class_items)
+
+pretty_print_rules(data_table, mapping, rules)
+```
+
+## Parameters 
+.....TODO
+
 # Decision Trees
 ## Python: scikit-learn DecisionTreeClassifier
 * must use continuous input features and categorical/discrete classes
