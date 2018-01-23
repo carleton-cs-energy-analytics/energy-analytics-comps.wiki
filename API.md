@@ -21,6 +21,10 @@ Example query: http://energycomps.its.carleton.edu/api/index.php/building/3/poin
 Lists all of a buildings points that have a point type equal to point type id. Each point is composed of a description, id, name, point source id (lucid vs Siemens), and point type id (ex. 13 is for temperature), and the room id containing the point.
 Example query: http://energycomps.its.carleton.edu/api/index.php/building/3/points/13
 
+## /point/name
+Lists all information including return type, units, factor, and point type name for a given point.
+Example query: http://energycomps.its.carleton.edu/api/index.php/point/BI.LAB.HW.TEMP
+
 ## /values/point/point_id/start/end
 Lists all of a point values between start and end. Each value is composed of a timestamp, a value, a return type, a factor, a point id, and a point type id.
 Example query: http://energycomps.its.carleton.edu/api/index.php/values/point/528/2016-08-18/2017-08-19
