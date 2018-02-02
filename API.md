@@ -45,6 +45,10 @@ Example query: http://energycomps.its.carleton.edu/api/index.php/values/building
 Returns all values at timestamp. Each value is composed of a timestamp, a value, a return type, a factor, a point id, and a point type id.
 Example query: http://energycomps.its.carleton.edu/api/index.php/values/2016-08-18 00:45:00
 
-## /values/building/building_id/start/end/point_type
+## /values/building/building_id/start/end/type/point_type
 Lists all of a buildings values between start and end for all points that have a type of point type. Each value is composed of a timestamp, a value, a return type, a factor, a point id, and a point type id.
-Example query: http://energycomps.its.carleton.edu/api/index.php/values/building/3/2016-08-18/2017-08-19/13
+Example query: http://energycomps.its.carleton.edu/api/index.php/values/building/3/2016-08-18/2017-08-19/type/13
+
+## /values/building/building_id/start/end/source/source_id
+Lists all of a buildings values between start and end for all points that have a source of source_id, eg 1 for lucid. Each value is composed of a timestamp, a value, a return type, a factor, a point id, and a point type id.
+Example query: http://energycomps.its.carleton.edu/api/index.php/values/building/3/2016-08-18/2017-08-19/source/1
