@@ -29,6 +29,9 @@ pretty_print_rules(data_table, mapping, rules)
 ## Parameters 
 .....TODO
 
+## Using the Orange3 Widget
+This is a much faster way of running association rules.  The only issue is that we will only be able to look at 100 rules at a time, but we can use filtering of both input and output to look at a subset of the rules that might interest us
+
 # Decision Trees
 ## Python: scikit-learn DecisionTreeClassifier
 * must use continuous input features and categorical/discrete classes
