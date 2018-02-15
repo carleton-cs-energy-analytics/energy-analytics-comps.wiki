@@ -10,5 +10,11 @@ We chose this approach because:
 [Kmeans](https://en.wikipedia.org/wiki/K-means_clustering) is a clustering analysis algorithm that, given data points and a number, n, of desired clusters will categorize m-dimensional data points into n categories.
 
 # Insert an example here with a couple pictures
+https://docs.google.com/presentation/d/19NAHDsxQbjwuffGsPYSBg3DXJbbPDzCakr4zOrQdhdE/edit#slide=id.g31e789b1e2_0_1
 
 # Insert how to run it here
+```
+analysis/anomaly_detection/anomaly_detection.py
+```
+
+Follow formatting in plot_cluster to get the data that is shown in above presentation
