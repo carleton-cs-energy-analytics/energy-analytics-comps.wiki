@@ -1,26 +1,3 @@
-# Terminology
-
-Basically, everything in git centers around (a) commits, (b) branches, and (c) local/remote locations where the code is stored. Most of the terms you encounter are just labels for one of those things-- a commit, a branch, or a location. Really, everything centers around commits, and labels for branches and locations are still just labels for particular commits.
-
-* To see a log of commits, type `git log` (or maybe `git log --oneline`)
-* To see all the branches, type `git branch` (or maybe `git branch -vv`)
-* To see the remote locations where the code is, type `git remote` (or maybe `git remote -v`)
-
-> Note: A "commit" is a complete snapshot of the entire codebase at a particular point in time. It has a unique hash, which is based on all the code in all your current files, as well as the hash of the previous commit. Git can always "recreate" a given commit, by replaying a series of changes between that commit and your current code.
-
-Some terms:
-
-|term     |Category  | Description                                                                            |
-|---------|----------|----------------------------------------------------------------------------------------|
-|HEAD     |Commit    | The commit that you are currently looking at (your files match this commit)            |
-|master   |Branch    | Simply the default name for the first/primary branch. (You can add lots of branches and name them whatever you like)|
-|origin   |Location  | Simply the default name for the first/primary remote server, usually GitHub. (You can add lots of remote servers, and name them whatever you like) |
-
-Thus,
-
-* `git reset --hard origin/master` resets your local files to look like the ones on the origin's copy of the master branch.
-* `git reset --hard HEAD` resets your local files to look they do in your local commit that HEAD is pointing to (discarding any changes you've made without committing).
-
 # Use `git log` to see what's going on
 
 `git log` shows a record of commits. You can add flags to make this a very insightful look at the various branches people are working on.
