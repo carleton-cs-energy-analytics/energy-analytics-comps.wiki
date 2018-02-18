@@ -24,5 +24,5 @@ To delete local references to no longer existing remote branches:
 1.  `git remote prune origin`
 
 To delete local branches now merged into master:
-1. checkout your master branch
+1. `git checkout master`
 2. `git branch --merged | grep -v '^[ *]*master$' | xargs git branch -d`
